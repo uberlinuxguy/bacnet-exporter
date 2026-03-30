@@ -1,0 +1,38 @@
+{
+  "bacnet_broadcast_address": "255.255.255.255",
+  "bacnet_port": 47808,
+  "bacnet_timeout": 5.0,
+  "bacnet_local_device_ip": null,
+  "prometheus_host": "0.0.0.0",
+  "prometheus_port": 8080,
+  "prometheus_metrics_path": "/metrics",
+  "scrape_interval": 15,
+  "scrape_timeout": 10,
+  "auto_discover": false,
+  "log_level": "INFO",
+  "devices": [
+    {
+      "device_id": 1,
+      "ip_address": "192.168.1.100",
+      "port": 47808,
+      "name": "HVAC Controller",
+      "objects": [
+        {
+          "object_type": "analog-input",
+          "object_instance": 0,
+          "properties": ["present-value", "reliability"]
+        },
+        {
+          "object_type": "analog-input",
+          "object_instance": 1,
+          "properties": ["present-value", "reliability"]
+        },
+        {
+          "object_type": "binary-input",
+          "object_instance": 0,
+          "properties": ["present-value"]
+        }
+      ]
+    }
+  ]
+}
